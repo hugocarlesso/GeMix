@@ -1,6 +1,31 @@
-# GeMix – GAN-Mixup CT Classification 🧠✨
+# GeMix: Conditional GAN-Based Mixup for Improved Medical Image Augmentation - CBMI 2025 🧠✨
 
-**GeMix** is a modular framework to generate GAN-based mixup CT datasets and train robust classifiers.
+TLDR; **GeMix** is a modular framework to generate GAN-based mixup CT datasets and train robust classifiers.
+
+---
+
+## Abstract
+
+In this repo, we implement **GeMix**, a two-stage framework that replaces heuristic blending with a learned, label-aware interpolation powered by class-conditional GANs. First, a StyleGAN2-ADA generator is trained on the target dataset. During augmentation, we sample two label vectors from Dirichlet priors biased toward different classes and blend them via a Beta-distributed coefficient. Then, we condition the generator on this soft label to synthesize visually coherent images that lie along a continuous class manifold. We benchmark GeMix on the large-scale COVIDx-CT-3 dataset using three backbones (ResNet-50, ResNet-101, EfficientNet-B0). When combined with real data, our method increases macro-F1 over traditional mixup for all backbones, reducing the false negative rate for COVID-19 detection. GeMix is thus a drop-in replacement for pixel-space mixup, delivering stronger regularization and greater semantic fidelity, without disrupting existing training pipelines. 
+
+---
+
+## Citation
+
+If you use this code in your research, please cite the corresponding paper:
+
+Hugo Carlesso, Maria Eliza Patulea, Moncef Garouani, Radu Tudor Ionescu, and Josiane Mothe. "GeMix: Conditional GAN-Based Mixup for Improved Medical Image Augmentation." In International Conference on Content-Based Multimedia Indexing (CBMI), pp. 1-7. IEEE, 2025.
+
+```
+@inproceedings{carlesso2025gemix,
+  title={GeMix: Conditional GAN-Based Mixup for Improved Medical Image Augmentation},
+  author={Carlesso, Hugo and Patulea, Maria Eliza and Garouani, Moncef and Ionescu, Radu Tudor and Mothe, Josiane},
+  booktitle={International Conference on Content-Based Multimedia Indexing (CBMI)},
+  pages={1--7},
+  year={2025},
+  organization={IEEE}
+}
+```
 
 ---
 
