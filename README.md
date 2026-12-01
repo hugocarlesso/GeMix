@@ -208,7 +208,3 @@ setup.py, README.md, LICENSE, .gitignore, .gitattributes
 
 This project is licensed under the [MIT License](LICENSE).
 
----
-
-## 💬 Contact
-
